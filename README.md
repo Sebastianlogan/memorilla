@@ -312,3 +312,11 @@ run untrusted ones in an isolated environment.
 
 The code is released under the [Apache 2.0 license](LICENSE). Each config of Memorilla-Data keeps the license of its
 source dataset, and PersonalizationV4 is released under CC BY 4.0.
+
+
+## Contributing
+All contributions are welcome.
+Please search open issues before creating a new one.
+Keep pull requests small and focused.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
